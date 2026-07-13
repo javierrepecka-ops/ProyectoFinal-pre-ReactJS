@@ -1,3 +1,6 @@
+import { FaInstagram, FaFacebookF, FaXTwitter, FaYoutube } from 'react-icons/fa6'
+import { SocialRow } from '../../styles/styled.js'
+
 function Footer() {
   return (
     <footer className="site-footer">
@@ -8,6 +11,20 @@ function Footer() {
             Wilson Tenis. Más de un siglo innovando en el deporte para que
             jugadores de todos los niveles compitan con confianza.
           </p>
+          <SocialRow>
+            <a href="#" aria-label="Instagram">
+              <FaInstagram />
+            </a>
+            <a href="#" aria-label="Facebook">
+              <FaFacebookF />
+            </a>
+            <a href="#" aria-label="X">
+              <FaXTwitter />
+            </a>
+            <a href="#" aria-label="YouTube">
+              <FaYoutube />
+            </a>
+          </SocialRow>
         </div>
 
         <div className="footer-links">

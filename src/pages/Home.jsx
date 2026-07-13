@@ -1,9 +1,18 @@
 import { Link } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 import TeamSection from '../components/team/TeamSection.jsx'
 
 function Home() {
   return (
     <>
+      <Helmet>
+        <title>Wilson Tenis Argentina | Raquetas, pelotas y colección RF</title>
+        <meta
+          name="description"
+          content="Equipate como un campeón: raquetas, pelotas, raqueteros y la exclusiva colección RF de Roger Federer con tecnología Wilson."
+        />
+      </Helmet>
+
       <section className="hero-fullscreen">
         <img
           className="hero-fullscreen-bg"

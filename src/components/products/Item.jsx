@@ -1,8 +1,10 @@
+import Card from 'react-bootstrap/Card'
 import { Link } from 'react-router-dom'
+import { FaArrowRight } from 'react-icons/fa'
 
 function Item({ product }) {
   return (
-    <article className="product-card">
+    <Card className="product-card h-100 w-100">
       <div
         className={`product-card-images ${
           ['pelotas', 'raqueteros', 'raquetas'].includes(product.section)
@@ -21,17 +23,17 @@ function Item({ product }) {
           alt={`${product.name} vista alternativa`}
         />
       </div>
-      <div className="product-card-content">
+      <Card.Body className="product-card-content">
         <span className="product-category">{product.category}</span>
-        <h2>{product.name}</h2>
+        <Card.Title as="h2">{product.name}</Card.Title>
         <div className="product-card-footer">
           <strong>${product.price.toLocaleString('es-AR')}</strong>
           <Link className="button" to={`/producto/${product.id}`}>
-            Ver detalle
+            Ver detalle <FaArrowRight aria-hidden="true" />
           </Link>
         </div>
-      </div>
-    </article>
+      </Card.Body>
+    </Card>
   )
 }
 

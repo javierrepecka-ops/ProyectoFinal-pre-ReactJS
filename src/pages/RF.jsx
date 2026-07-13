@@ -1,20 +1,35 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
+import Alert from 'react-bootstrap/Alert'
+import Col from 'react-bootstrap/Col'
+import Row from 'react-bootstrap/Row'
+import Spinner from 'react-bootstrap/Spinner'
 import Item from '../components/products/Item.jsx'
+import { getProducts } from '../services/productsService.js'
 
 function RF() {
   const [products, setProducts] = useState([])
   const [isLoading, setIsLoading] = useState(true)
+  const [error, setError] = useState('')
 
   useEffect(() => {
-    fetch('/productos.json')
-      .then((response) => response.json())
+    getProducts()
       .then((data) => setProducts(data.filter((product) => product.section === 'rf')))
+      .catch((fetchError) => setError(fetchError.message))
       .finally(() => setIsLoading(false))
   }, [])
 
   return (
     <div className="rf-page">
+      <Helmet>
+        <title>Colección RF by Roger Federer | Wilson Tenis Argentina</title>
+        <meta
+          name="description"
+          content="Descubrí la colección RF de Roger Federer: raquetas y raqueteros premium con la calidad legendaria de Wilson."
+        />
+      </Helmet>
+
       <section className="rf-hero">
         <img src="/img/hero-roger.png" alt="Roger Federer con raquetas Wilson RF" />
         <div className="rf-hero-overlay" />
@@ -44,13 +59,20 @@ function RF() {
         </div>
 
         {isLoading ? (
-          <p className="status-message rf-status">Cargando colección RF...</p>
-        ) : (
-          <div className="product-grid rf-product-grid">
-            {products.map((product) => (
-              <Item key={product.id} product={product} />
-            ))}
+          <div className="status-message rf-status text-center py-5">
+            <Spinner animation="border" role="status" variant="light" />
+            <p className="mt-3">Cargando colección RF...</p>
           </div>
+        ) : error ? (
+          <Alert variant="danger">{error}</Alert>
+        ) : (
+          <Row className="g-4 rf-product-grid">
+            {products.map((product) => (
+              <Col className="d-flex" key={product.id} lg={4} sm={6} xs={12}>
+                <Item product={product} />
+              </Col>
+            ))}
+          </Row>
         )}
 
         <div className="rf-cta">
