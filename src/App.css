@@ -908,8 +908,53 @@
   align-items: start;
 }
 
+.admin-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: -1rem 0 2rem;
+}
+
+.admin-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem;
+  background: var(--wilson-white);
+  border: 1px solid var(--wilson-border);
+  border-radius: 1rem;
+  box-shadow: 0 12px 30px rgba(17, 17, 17, 0.05);
+}
+
+.admin-summary-card svg {
+  width: 2.35rem;
+  height: 2.35rem;
+  padding: 0.55rem;
+  color: var(--wilson-white);
+  background: var(--wilson-red);
+  border-radius: 999px;
+}
+
+.admin-summary-card strong,
+.admin-summary-card span {
+  display: block;
+}
+
+.admin-summary-card strong {
+  color: var(--wilson-black);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.admin-summary-card span {
+  color: var(--wilson-gray);
+  font-size: 0.88rem;
+}
+
 .admin-card {
+  position: relative;
   padding: 1.5rem;
+  overflow: hidden;
 }
 
 .admin-card-heading {
@@ -925,11 +970,34 @@
 }
 
 .admin-card-heading h2 {
-  margin-bottom: 0;
+  margin-bottom: 0.35rem;
+}
+
+.admin-card-heading p {
+  margin: 0;
+  color: var(--wilson-gray);
+  line-height: 1.55;
 }
 
 .admin-edit-alert {
   border-left: 4px solid #0d6efd;
+}
+
+.admin-table-helper {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 0.85rem;
+}
+
+.admin-table-helper svg {
+  flex: 0 0 auto;
+  margin-top: 0.15rem;
 }
 
 .form-grid {
@@ -988,6 +1056,18 @@
 .admin-products-table td {
   color: var(--wilson-black);
   vertical-align: middle;
+}
+
+.admin-products-table td strong,
+.admin-products-table td small {
+  display: block;
+}
+
+.admin-products-table td small {
+  max-width: 320px;
+  margin-top: 0.25rem;
+  color: var(--wilson-gray);
+  line-height: 1.35;
 }
 
 .admin-product-thumbnail {
@@ -1266,6 +1346,10 @@
     grid-template-columns: 1fr;
   }
 
+  .admin-summary {
+    grid-template-columns: 1fr;
+  }
+
   .carousel-viewport {
     min-height: 380px;
     padding: 2rem 3.5rem;
@@ -1310,6 +1394,10 @@
 
   .admin-row-actions {
     justify-content: flex-start;
+  }
+
+  .admin-products-table td small {
+    max-width: none;
   }
 
   .footer-bottom {

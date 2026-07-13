@@ -6,7 +6,14 @@ import Button from 'react-bootstrap/Button'
 import Modal from 'react-bootstrap/Modal'
 import Spinner from 'react-bootstrap/Spinner'
 import Table from 'react-bootstrap/Table'
-import { FaEdit, FaTimes, FaTrash } from 'react-icons/fa'
+import { FaEdit, FaTimes } from 'react-icons/fa'
+import {
+  FaBoxesStacked,
+  FaCircleCheck,
+  FaLayerGroup,
+  FaPlus,
+  FaTrash,
+} from 'react-icons/fa6'
 import ProductForm from '../components/products/ProductForm.jsx'
 import {
   createProduct,
@@ -119,7 +126,34 @@ function AdminProducts() {
       <div className="section-heading">
         <span>Panel privado</span>
         <h1>Gestión de productos</h1>
-        <p>Administrá el catálogo con operaciones de alta, edición y baja.</p>
+        <p>
+          Agregá nuevos productos desde el formulario y administrá el catálogo
+          desde la tabla.
+        </p>
+      </div>
+
+      <div className="admin-summary">
+        <div className="admin-summary-card">
+          <FaBoxesStacked aria-hidden="true" />
+          <div>
+            <strong>{products.length}</strong>
+            <span>productos cargados</span>
+          </div>
+        </div>
+        <div className="admin-summary-card">
+          <FaLayerGroup aria-hidden="true" />
+          <div>
+            <strong>{new Set(products.map((product) => product.category)).size}</strong>
+            <span>categorías</span>
+          </div>
+        </div>
+        <div className="admin-summary-card">
+          <FaCircleCheck aria-hidden="true" />
+          <div>
+            <strong>{products.filter((product) => product.stock > 0).length}</strong>
+            <span>con stock</span>
+          </div>
+        </div>
       </div>
 
       <div className="admin-layout">
@@ -127,6 +161,10 @@ function AdminProducts() {
           <div className="admin-card-heading">
             <span>{editingProduct ? 'Modo edición' : 'Nuevo producto'}</span>
             <h2>{editingProduct ? 'Editar producto' : 'Agregar producto'}</h2>
+            <p>
+              Completá los datos principales. Los campos marcados como
+              obligatorios no pueden quedar vacíos.
+            </p>
           </div>
 
           {editingProduct && (
@@ -170,6 +208,16 @@ function AdminProducts() {
           {error && <Alert variant="danger">{error}</Alert>}
           {successMessage && <Alert variant="success">{successMessage}</Alert>}
 
+          {!isLoading && products.length > 0 && (
+            <div className="admin-table-helper">
+              <FaPlus aria-hidden="true" />
+              <span>
+                Para modificar un producto, tocá <strong>Editar</strong>. Para
+                borrarlo, usá <strong>Eliminar</strong> y confirmá la acción.
+              </span>
+            </div>
+          )}
+
           {!isLoading && products.length === 0 && (
             <div className="admin-empty-state">
               <h3>Todavía no hay productos</h3>
@@ -206,6 +254,7 @@ function AdminProducts() {
                     </td>
                     <td>
                       <strong>{product.name}</strong>
+                      <small>{product.description}</small>
                     </td>
                     <td>{product.category}</td>
                     <td>${product.price.toLocaleString('es-AR')}</td>
