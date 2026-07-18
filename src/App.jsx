@@ -4,6 +4,7 @@ import PrivateRoute from './components/auth/PrivateRoute.jsx'
 import Layout from './components/layout/Layout.jsx'
 import AdminProducts from './pages/AdminProducts.jsx'
 import Cart from './pages/Cart.jsx'
+import GestionCupones from './pages/GestionCupones.jsx'
 import Home from './pages/Home.jsx'
 import ItemDetailContainer from './pages/ItemDetailContainer.jsx'
 import ItemListContainer from './pages/ItemListContainer.jsx'
@@ -35,6 +36,14 @@ function App() {
           element={
             <PrivateRoute>
               <AdminProducts />
+            </PrivateRoute>
+          }
+        />
+        <Route
+          path="/admin/cupones"
+          element={
+            <PrivateRoute>
+              <GestionCupones />
             </PrivateRoute>
           }
         />

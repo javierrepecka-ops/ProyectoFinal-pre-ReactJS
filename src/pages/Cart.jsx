@@ -4,6 +4,13 @@ import Button from 'react-bootstrap/Button'
 import { FaTrashAlt, FaRegTrashAlt } from 'react-icons/fa'
 import { useCart } from '../context/useCart.js'
 
+function formatCurrency(value) {
+  const numberValue = Number(value)
+  const safeValue = Number.isFinite(numberValue) ? numberValue : 0
+
+  return safeValue.toLocaleString('es-AR')
+}
+
 function Cart() {
   const { cart, clearCart, removeFromCart, totalItems, totalPrice } = useCart()
 
@@ -25,7 +32,7 @@ function Cart() {
   return (
     <section className="page-section">
       <Helmet>
-        <title>Tu carrito ({totalItems}) | Wilson Tenis Argentina</title>
+        <title>{`Tu carrito (${totalItems}) | Wilson Tenis Argentina`}</title>
       </Helmet>
 
       <div className="section-heading">
@@ -35,29 +42,34 @@ function Cart() {
       </div>
 
       <div className="cart-list">
-        {cart.map((item) => (
-          <article className="cart-item" key={item.id}>
-            <img src={item.image} alt={item.name} />
-            <div>
-              <h2>{item.name}</h2>
-              <p>Cantidad: {item.quantity}</p>
-              <p>Precio unitario: ${item.price.toLocaleString('es-AR')}</p>
-            </div>
-            <strong>${(item.price * item.quantity).toLocaleString('es-AR')}</strong>
-            <button
-              className="icon-button"
-              type="button"
-              onClick={() => removeFromCart(item.id)}
-            >
-              <FaRegTrashAlt aria-hidden="true" /> Quitar
-            </button>
-          </article>
-        ))}
+        {cart.map((item) => {
+          const price = Number(item.price) || 0
+          const quantity = Number(item.quantity) || 0
+
+          return (
+            <article className="cart-item" key={item.id}>
+              <img src={item.image} alt={item.name} />
+              <div>
+                <h2>{item.name}</h2>
+                <p>Cantidad: {quantity}</p>
+                <p>Precio unitario: ${formatCurrency(price)}</p>
+              </div>
+              <strong>${formatCurrency(price * quantity)}</strong>
+              <button
+                className="icon-button"
+                type="button"
+                onClick={() => removeFromCart(item.id)}
+              >
+                <FaRegTrashAlt aria-hidden="true" /> Quitar
+              </button>
+            </article>
+          )
+        })}
       </div>
 
       <aside className="cart-summary">
         <p>Total de unidades: {totalItems}</p>
-        <strong>Total: ${totalPrice.toLocaleString('es-AR')}</strong>
+        <strong>Total: ${formatCurrency(totalPrice)}</strong>
         <Button type="button" variant="dark" onClick={clearCart}>
           <FaTrashAlt aria-hidden="true" /> Vaciar carrito
         </Button>

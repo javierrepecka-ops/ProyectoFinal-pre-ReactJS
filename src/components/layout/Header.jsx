@@ -17,6 +17,7 @@ function Header() {
         <NavLink to="/productos">Productos</NavLink>
         <NavLink to="/rf">RF</NavLink>
         <NavLink to="/admin">Gestión</NavLink>
+        <NavLink to="/admin/cupones">Cupones</NavLink>
         <NavLink to="/carrito">Carrito</NavLink>
       </nav>
 

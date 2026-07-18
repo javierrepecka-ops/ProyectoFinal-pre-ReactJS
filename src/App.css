@@ -908,11 +908,19 @@
   align-items: start;
 }
 
+.coupon-admin-layout {
+  grid-template-columns: minmax(300px, 0.7fr) minmax(480px, 1.3fr);
+}
+
 .admin-summary {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   margin: -1rem 0 2rem;
+}
+
+.coupon-summary {
+  grid-template-columns: minmax(220px, 360px);
 }
 
 .admin-summary-card {
@@ -1381,15 +1389,19 @@
   }
 
   .cart-item,
-  .cart-summary,
   .admin-product-row,
   .form-grid {
     grid-template-columns: 1fr;
   }
 
-  .cart-summary,
+  .cart-item,
   .admin-product-row {
     align-items: start;
+  }
+
+  .cart-summary {
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .admin-row-actions {
