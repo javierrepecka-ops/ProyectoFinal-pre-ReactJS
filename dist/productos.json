@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "name": "Wilson Blade 104 V9",
+    "section": "raquetas",
+    "category": "Raquetas",
+    "price": 389999,
+    "stock": 8,
+    "image": "/img/blade1.png",
+    "imageHover": "/img/blade2.png",
+    "description": "Control y feel premium para jugadores que buscan precisión en cada golpe.",
+    "biography": "La Wilson Blade 104 V9 combina la tradición de la línea Blade con tecnología moderna para ofrecer un marco estable, cómodo y preciso. Diseñada para jugadores intermedios y avanzados que priorizan el control sobre la potencia bruta, esta raqueta entrega una respuesta consistente desde la línea de fondo y en la red. Su construcción equilibrada permite generar efecto con confianza sin sacrificar estabilidad en intercambios exigentes.",
+    "specs": {
+      "Tamaño de cabeza": "104 in²",
+      "Balance sin encordar": "33 cm",
+      "Peso sin encordar": "295 g",
+      "Patrón de encordado": "16x19",
+      "Tipo de Jugador": "Intermedio / Avanzado"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Wilson Clash 100 V3",
+    "section": "raquetas",
+    "category": "Raquetas",
+    "price": 359999,
+    "stock": 10,
+    "image": "/img/clash1.png",
+    "imageHover": "/img/clash2.png",
+    "description": "Flexibilidad inteligente y confort excepcional en cada swing.",
+    "biography": "La Clash 100 V3 revoluciona la experiencia de juego con un marco flexible que reduce vibraciones y protege el brazo. Ideal para jugadores que buscan potencia controlada y una sensación suave al impacto, esta raqueta se adapta a estilos versátiles: defensa, transición y ataque. Su diseño favorece la confianza en golpes largos y permite mantener la consistencia durante partidos intensos.",
+    "specs": {
+      "Tamaño de cabeza": "100 in²",
+      "Balance sin encordar": "31 cm",
+      "Peso sin encordar": "295 g",
+      "Patrón de encordado": "16x20",
+      "Tipo de Jugador": "Intermedio"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Wilson Ultra 100 V4",
+    "section": "raquetas",
+    "category": "Raquetas",
+    "price": 349999,
+    "stock": 12,
+    "image": "/img/ultra1.png",
+    "imageHover": "/img/ultra2.png",
+    "description": "Potencia explosiva con estabilidad para dominar desde el fondo.",
+    "biography": "La Ultra 100 V4 está pensada para jugadores que quieren acelerar la pelota sin perder control. Su perfil aerodinámico y construcción reforzada generan velocidad en el saque y en los groundstrokes, mientras mantiene una respuesta predecible en la zona de impacto. Una opción ideal para tenistas ofensivos que buscan un marco dinámico y listo para competir en cualquier superficie.",
+    "specs": {
+      "Tamaño de cabeza": "100 in²",
+      "Balance sin encordar": "32 cm",
+      "Peso sin encordar": "300 g",
+      "Patrón de encordado": "16x19",
+      "Tipo de Jugador": "Intermedio / Avanzado ofensivo"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Wilson US Open Extra Duty",
+    "section": "pelotas",
+    "category": "Pelotas",
+    "price": 18999,
+    "stock": 40,
+    "image": "/img/pelotas1.png",
+    "imageHover": "/img/pelotas1.png",
+    "description": "Pelotas oficiales de competencia con máxima durabilidad en cancha dura.",
+    "biography": "Las Wilson US Open Extra Duty son el estándar de referencia para torneos y entrenamientos exigentes. Desarrolladas para resistir el desgaste en superficies duras, mantienen presión y respuesta uniforme durante más tiempo. Su construcción premium garantiza un rebote consistente, ideal para jugadores que entrenan a diario y necesitan confiabilidad en cada intercambio.",
+    "specs": {
+      "Aprobado por la ITF para el juego de competencia.": "Sí",
+      "El núcleo está compuesto de caucho natural para una máxima consistencia y elasticidad.": "Núcleo de caucho natural de alta calidad",
+      "El fieltro más grueso prolonga la durabilidad en todo tipo de superficies.": "Fieltro reforzado para cancha dura",
+      "El overcap ecológico reduce los residuos de plástico.": "Overcap ecológico incluido",
+      "El tubo incluye 3 pelotas.": "3 pelotas por tubo"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Wilson Roland Garros All Court",
+    "section": "pelotas",
+    "category": "Pelotas",
+    "price": 17999,
+    "stock": 35,
+    "image": "/img/pelotas2.png",
+    "imageHover": "/img/pelotas2.png",
+    "description": "Pelotas edición Roland Garros ideales para jugar más tiempo en todas las superficies.",
+    "biography": "Las Wilson Roland Garros All Court combinan la tradición del torneo parisino con una construcción pensada para resistir en múltiples superficies. Su fieltro de calidad y núcleo de caucho natural ofrecen un rebote constante y una durabilidad superior, perfectas para entrenamientos y partidos en cancha dura, polvo de ladrillo o césped.",
+    "specs": {
+      "Aprobado por la ITF para el juego de competencia.": "Sí",
+      "El núcleo está compuesto de caucho natural para una máxima consistencia y elasticidad.": "Núcleo de caucho natural",
+      "El fieltro más grueso prolonga la durabilidad en todo tipo de superficies.": "Fieltro reforzado All Court",
+      "El overcap ecológico reduce los residuos de plástico.": "Overcap ecológico incluido",
+      "El tubo incluye 3 pelotas.": "3 pelotas por tubo"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Wilson Blade Super Tour 6 Pack",
+    "section": "raqueteros",
+    "category": "Raqueteros",
+    "price": 129999,
+    "stock": 6,
+    "image": "/img/raquetero-blade.png",
+    "imageHover": "/img/raquetero-blade2.png",
+    "description": "Raquetero premium con protección térmica y gran capacidad de almacenamiento.",
+    "biography": "El Blade Super Tour 6 Pack está diseñado para jugadores que viajan con todo su equipamiento. Combina compartimentos amplios, organización inteligente y materiales resistentes para acompañarte en torneos y entrenamientos intensos. Su estética Blade lo convierte en una pieza funcional y representativa de la línea más icónica de Wilson.",
+    "specs": {
+      "Compartimento para raquetas Thermoguard: El forro Thermoguard protege los equipos frente a las temperaturas extremas.": "Sí, protección térmica incluida",
+      "Compartimento para zapatos: Espacio de almacenamiento interior con capacidad para un par de zapatillas adicional en los viajes.": "Compartimento ventilado para calzado",
+      "Compartimento(s) completo(s) para raquetas: El compartimento puede almacenar raquetas, equipos más grandes y otros tipos de equipos.": "Hasta 6 raquetas",
+      "Bolsillo grande para accesorios: El bolsillo funciona como espacio adicional para el equipo y almacenamiento personal.": "Bolsillo frontal amplio",
+      "Cremalleras con cierre de seguridad Las cremalleras se bloquean juntas para mantener el contenido de la bolsa seco y libre de derrames.": "Cierre de seguridad incluido",
+      "Sistema de transporte dual: Sistema de transporte versátil que incluye correa de transporte ajustable para los hombros y correas de mochila acolchadas.": "Correa y mochila acolchada"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Wilson RF Tournament Rackpack",
+    "section": "rf",
+    "category": "Colección RF",
+    "price": 149999,
+    "stock": 5,
+    "image": "/img/raquetero-roger.png",
+    "imageHover": "/img/raquetero-roger2.png",
+    "description": "Raquetero inspirado en Roger Federer con diseño elegante y funcional.",
+    "biography": "El RF Tournament Rackpack forma parte de la colección Roger Federer y refleja la elegancia y funcionalidad que caracterizan al tenista suizo. Pensado para quienes valoran el orden, la protección del equipo y un diseño distintivo, este raquetero ofrece compartimentos generosos y acabados premium para competir con estilo en cada torneo.",
+    "specs": {
+      "Compartimento para raquetas Thermoguard: El forro Thermoguard protege los equipos frente a las temperaturas extremas.": "Forro Thermoguard premium",
+      "Compartimento para zapatos: Espacio de almacenamiento interior con capacidad para un par de zapatillas adicional en los viajes.": "Compartimento interior para zapatillas",
+      "Compartimento(s) completo(s) para raquetas: El compartimento puede almacenar raquetas, equipos más grandes y otros tipos de equipos.": "Compartimento principal reforzado",
+      "Bolsillo grande para accesorios: El bolsillo funciona como espacio adicional para el equipo y almacenamiento personal.": "Bolsillos laterales y frontales",
+      "Cremalleras con cierre de seguridad Las cremalleras se bloquean juntas para mantener el contenido de la bolsa seco y libre de derrames.": "Cremalleras con bloqueo",
+      "Sistema de transporte dual: Sistema de transporte versátil que incluye correa de transporte ajustable para los hombros y correas de mochila acolchadas.": "Transporte dual acolchado"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Wilson Roland Garros Team",
+    "section": "raqueteros",
+    "category": "Raqueteros",
+    "price": 99999,
+    "stock": 9,
+    "image": "/img/raquetero-roland.png",
+    "imageHover": "/img/raquetero-roland2.png",
+    "description": "Raquetero edición Roland Garros con estilo clásico y gran practicidad.",
+    "biography": "Inspirado en el torneo más emblemático sobre arcilla, el Roland Garros Team combina la estética parisina con la funcionalidad que exige el día a día en la cancha. Espacios bien distribuidos, materiales resistentes y detalles de la edición oficial lo convierten en el compañero ideal para entrenamientos y partidos en polvo de ladrillo.",
+    "specs": {
+      "Compartimento para raquetas Thermoguard: El forro Thermoguard protege los equipos frente a las temperaturas extremas.": "Protección térmica incluida",
+      "Compartimento para zapatos: Espacio de almacenamiento interior con capacidad para un par de zapatillas adicional en los viajes.": "Compartimento para calzado",
+      "Compartimento(s) completo(s) para raquetas: El compartimento puede almacenar raquetas, equipos más grandes y otros tipos de equipos.": "Compartimento para múltiples raquetas",
+      "Bolsillo grande para accesorios: El bolsillo funciona como espacio adicional para el equipo y almacenamiento personal.": "Bolsillo de accesorios amplio",
+      "Cremalleras con cierre de seguridad Las cremalleras se bloquean juntas para mantener el contenido de la bolsa seco y libre de derrames.": "Cierre seguro",
+      "Sistema de transporte dual: Sistema de transporte versátil que incluye correa de transporte ajustable para los hombros y correas de mochila acolchadas.": "Correas acolchadas ajustables"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Wilson RF 01 Pro",
+    "section": "rf",
+    "category": "Colección RF",
+    "price": 429999,
+    "stock": 4,
+    "image": "/img/roger-raqueta.png",
+    "imageHover": "/img/roger-raqueta2.png",
+    "description": "La raqueta insignia de Roger Federer. Precisión, elegancia y rendimiento de élite.",
+    "biography": "La RF 01 Pro nace de la visión de Roger Federer y representa la culminación de décadas de experiencia en las canchas más importantes del mundo. Diseñada para jugadores exigentes que buscan feel excepcional, control refinado y una conexión única con la pelota, esta raqueta honra el legado de uno de los grandes de la historia del tenis. Cada detalle refleja la búsqueda de la perfección que definió la carrera del suizo.",
+    "specs": {
+      "Tamaño de cabeza": "97 in²",
+      "Balance sin encordar": "31.5 cm",
+      "Peso sin encordar": "315 g",
+      "Patrón de encordado": "16x19",
+      "Tipo de Jugador": "Avanzado / Competición"
+    }
+  }
+]
